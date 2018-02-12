@@ -1,3 +1,5 @@
-Welcome to the railway_sign_detection wiki!
+### This is the wiki for railway sign detection project.
 
+We aim at detecting two types(QR sign & Bu-Bu sign) of railway signs in the night images.
+One of our strategy is to utilize two datasets that consists of real and virtual images.
 

@@ -8,11 +8,11 @@
 ## Task 1-2: Preprocessing (Week 1: Mar 12 ~ 18)
 * Developing preprocessing method
 
-## Task 2: Training
+## Task 2: Training (Week 2: Mar 19 ~ 25)
 * Dividing the entire images into two sets (one for training, the other for testing)
 * Training Yolo-v2
 
-## Task 3: Testing
+## Task 3: Testing (Week 3: Mar 26 ~ Apr 1)
 * Testing
 * Making quantitative results
 <br/>

@@ -1,18 +1,22 @@
-# Task A: Dataset generation from real images
-* Selecting images to be annotated among the entire given images
-* Annotating bounding boxes
-* Dividing the annotated images into two sets (one for training & the other for testing)
+**Task for YOLO-v2 sign detector trained with real images only.**
 
-# Task B: Dataset generation from virtual images 
-* Building a virtual environment (using Unity)
-* Fine-tuning of the virtual environment
-* Generating annotated images
+# Task 1-1: 
+* Selecting images to be annotated. (1st try)
+* Selecting images to be annotated. (2nd try)
+* Annotating
+<br/>
 
-# Task C: Training & Testing
-* Training Yolo-v2 object detector
-* Testing the detector, producing the quantitative result
-* Things to be considered for training
-  * Preprocessing
-  * A way for combination of real images and virtual ones
-  * Handling one sign with multiple classes (as the appearance of the sign varies according to the distance)
+# Task 1-2:
+* Developing preprocessing method
+<br/>
+
+# Task 2: 
+* Dividing the entire images into two sets (one for training, the other for testing)
+* Training Yolo-v2
+<br/>
+
+# Task 3:
+* Testing
+* Making quantitative results
+<br/>
 

@@ -31,6 +31,8 @@ Furthermore, it needs to run real-time (>= 10 Hz) and work in resource-limited s
   - Finding a specific area in which a sign is expected to appear
   - Preprocessing for making sign distinctive
   - Augmenting the training images
+* To do:
+  - Writing scripts for all the tasks
 <br/>
 
 ## Step 5: training

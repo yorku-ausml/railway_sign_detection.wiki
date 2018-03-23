@@ -5,7 +5,6 @@ The sign detector is supposed to detect QR-code and variants of Bu sign.
 
 Furthermore, it needs to run real-time (>= 10 Hz) and work in resource-limited system, such as GTX 1050 with 2GB memory.
 <br/>
-<br/>
 
 ## Step 1: undistorting all the given images and gathering images-to-be-annotated
 * Status: Done at Mar 22 2018.

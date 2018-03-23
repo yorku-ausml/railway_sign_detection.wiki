@@ -12,14 +12,17 @@ Furthermore, it needs to run real-time (>= 10 Hz) and work in resource-limited s
 * Worker: Jungwon and Kang
 * Undistorted 70657 images.
 * Gathered 1757 images-to-be-annotated among 70657 images.
+<br/>
 
 ## Step 2: annotating bounding boxes
 * Status: Not done yet
 * Worker: Supporters
+<br/>
 
 ## Step 3: dividing the entire annotated images into training/testing set
 * Status: Not done yet
 * Worker: Jungwon and Kang
+<br/>
 
 ## Step 4: image processing
 * Status: Not done yet
@@ -28,6 +31,7 @@ Furthermore, it needs to run real-time (>= 10 Hz) and work in resource-limited s
   - Finding a specific area in which a sign is expected to appear
   - Preprocessing for making sign distinctive
   - Augmenting the training images
+<br/>
 
 ## Step 5: training
 * Status: Not done yet
@@ -36,6 +40,7 @@ Furthermore, it needs to run real-time (>= 10 Hz) and work in resource-limited s
   - Training
 * To do:
   - Training (with a specific area in an image)
+<br/>
 
 ## Step 6: testing 
 * Status: Not done yet

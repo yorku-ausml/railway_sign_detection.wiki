@@ -8,3 +8,4 @@
 
 [Faster R-CNN Explained](https://medium.com/@smallfishbigsea/faster-r-cnn-explained-864d4fb7e3f8)
 
+[Coursera lecture on region proposals](https://www.coursera.org/learn/convolutional-neural-networks/lecture/aCYZv/optional-region-proposals)

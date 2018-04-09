@@ -24,12 +24,12 @@
 
 
 ## Using YOLO-v2 network for detecting two signs (Nov 2017)
+- Target signs: two signs - QR code, Bu sign
 - [Darknet](https://pjreddie.com/darknet/)
 - [Darknet-ros](https://github.com/leggedrobotics/darknet_ros)
-- 
-- 
-- 
-
+- Durham dataset
+    - QR code: real
+    - Bu sign: synthetic
 
 ## dddd
 

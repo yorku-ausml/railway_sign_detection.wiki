@@ -23,8 +23,9 @@
 </br></br></br></br>
 
 
-## Applying YOLO-v2 network for detecting two signs (Nov 2017)
-- Darknet, Darknet-ros
+## Using YOLO-v2 network for detecting two signs (Nov 2017)
+- [Darknet](https://pjreddie.com/darknet/)
+- [Darknet-ros](https://github.com/leggedrobotics/darknet_ros)
 - 
 - 
 - 

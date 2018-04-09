@@ -20,7 +20,7 @@
     - P. Sermanet, et al, "[Overfeat: Integrated Recognition, Localization and Detection using Convolutional Networks](https://arxiv.org/abs/1312.6229)", ICLR 2014.
     - B. Huval, et al, "[An Empirical Evaluation of Deep Learning on Highway Driving](https://arxiv.org/abs/1504.01716)", arXiv:1504.01716 [cs.RO] Apr 17 2015.
     - C. Szegedy, et al "[Deep Neural Networks for Object Detection](https://papers.nips.cc/paper/5207-deep-neural-networks-for-object-detection.pdf)", NIPS 2013.
-</br></br></br></br>
+<br/><br/><br/>
 
 
 ## Using YOLO-v2 network for detecting two signs (Nov 2017)
@@ -30,9 +30,23 @@
 - Durham dataset
     - QR code: real
     - Bu sign: synthetic
+- Video: **To be added**
+- **Where is the dataset?**
+- **Where is the weight file?**
+- **darknet-ros setting description document**
+- **To be added** (result video)
+<br/><br/>
 
-## dddd
 
-sdfsf
+## Using YOLO-v2 network for detecting two signs in night images (Mar 2018)
+- **To be added: guideline for annotation**
+- **To be adeed: excel file**
+- German dataset (20171121)
+- annotation tool
+    - [BBox-Label-Tool](https://github.com/puzzledqs/BBox-Label-Tool)
+- Yolo-v2 training - [How to train YOLOv2 to detect custom objects](https://timebutt.github.io/static/how-to-train-yolov2-to-detect-custom-objects/)
+- **To be added** (result video)
+
+
 
 

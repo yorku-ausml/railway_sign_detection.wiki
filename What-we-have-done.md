@@ -7,6 +7,11 @@
 - For the testing, we used a laptop with NVIDIA GeForce 1050 (2GB Frame Buffer). 
 - We showed that the TT100K could detect quite small signs by means of an image pyramid. However, it took 27s per an image, which is too slow for real-time processing.
 
+- The following documents are ones that we made.
+    - [document 1 (20170524)](https://github.com/yorku-ausml/railway_sign_detection/blob/master/doc/tt100k/1_tt100k_20170524.pdf)
+    - [document 2 (20170717)](https://github.com/yorku-ausml/railway_sign_detection/blob/master/doc/tt100k/2_tt100k_20170717.pdf)
+    - [document 3 (20170927)](https://github.com/yorku-ausml/railway_sign_detection/blob/master/doc/tt100k/3_tt100k_20170927.pdf)
+
 - The following papers are directly related to the TT100K.
     - Z. Zhu, et al, "[Traffic-Sign Detection and Classification in the Wild](https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Zhu_Traffic-Sign_Detection_and_CVPR_2016_paper.pdf)", CVPR 2016.
     - P. Sermanet, et al, "[Overfeat: Integrated Recognition, Localization and Detection using Convolutional Networks](https://arxiv.org/abs/1312.6229)", ICLR 2014.

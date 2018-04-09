@@ -7,6 +7,9 @@
 - For the testing, we used a laptop with NVIDIA GeForce 1050 (2GB Frame Buffer). 
 - We showed that the TT100K could detect quite small signs by means of an image pyramid. However, it took 27s per an image, which is too slow for real-time processing.
 
+- This is the result video.
+    - **To be added**
+
 - The following documents are ones that we made.
     - [document 1 (20170524)](https://github.com/yorku-ausml/railway_sign_detection/blob/master/doc/tt100k/1_tt100k_20170524.pdf)
     - [document 2 (20170717)](https://github.com/yorku-ausml/railway_sign_detection/blob/master/doc/tt100k/2_tt100k_20170717.pdf)
@@ -17,11 +20,15 @@
     - P. Sermanet, et al, "[Overfeat: Integrated Recognition, Localization and Detection using Convolutional Networks](https://arxiv.org/abs/1312.6229)", ICLR 2014.
     - B. Huval, et al, "[An Empirical Evaluation of Deep Learning on Highway Driving](https://arxiv.org/abs/1504.01716)", arXiv:1504.01716 [cs.RO] Apr 17 2015.
     - C. Szegedy, et al "[Deep Neural Networks for Object Detection](https://papers.nips.cc/paper/5207-deep-neural-networks-for-object-detection.pdf)", NIPS 2013.
+</br></br></br></br>
 
 
-## dfdf
+## Applying YOLO-v2 network for detecting two signs (Nov 2017)
+- Darknet, Darknet-ros
+- 
+- 
+- 
 
-sdfsdf
 
 ## dddd
 

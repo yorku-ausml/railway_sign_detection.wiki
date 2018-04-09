@@ -1,11 +1,6 @@
 ## Applying TT100K network for detecting small signs (June 2017)
 
-- We used a network, called [TT100K](http://cg.cs.tsinghua.edu.cn/traffic-sign/).
-- It was implemented using Caffe, which is perhaps before than ver 1.0.
-- With the pre-trained network provided in their [website](http://cg.cs.tsinghua.edu.cn/traffic-sign/), we just tested the network on our testing images in order to see roughly the performance in detecting small signs.
-- The testing images are from our own Edmonton dataset.
-- For the testing, we used a laptop with NVIDIA GeForce 1050 (2GB Frame Buffer). 
-- We showed that the TT100K could detect quite small signs by means of an image pyramid. However, it took 27s per an image, which is too slow for real-time processing.
+- We used a network, called [TT100K](http://cg.cs.tsinghua.edu.cn/traffic-sign/). It was implemented using Caffe, which is perhaps before than ver 1.0. With the pre-trained network provided in their [website](http://cg.cs.tsinghua.edu.cn/traffic-sign/), we just tested the network on our testing images in order to see roughly the performance in detecting small signs. The testing images are from our own Edmonton dataset. For the testing, we used a laptop with NVIDIA GeForce 1050 (2GB Frame Buffer). We showed that the TT100K could detect quite small signs by means of an image pyramid. However, it took 27s per an image, which is too slow for real-time processing.
 
 - This is the result video.
     - **To be added**
